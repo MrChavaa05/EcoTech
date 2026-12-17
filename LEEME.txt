@@ -1,0 +1,45 @@
+ECOTECH — Página promocional con modelo 3D
+==========================================
+
+CÓMO ABRIR
+1. Descomprime el ZIP completo.
+2. Abre index.html con Chrome, Edge o Firefox.
+No requiere Live Server, instalación ni conexión a internet.
+El visor utiliza WebGL (aceleración gráfica del navegador). Si WebGL
+no está disponible, se muestra una vista estática del modelo.
+
+CONTROLES DEL VISOR
+- Arrastra para girar e inclinar la vista.
+- En pantalla táctil, utiliza dos dedos para hacer zoom.
+- Usa los botones de acercar y alejar.
+- Cambia entre perspectiva, frente, lateral y posterior.
+- Activa o pausa el giro automático.
+- Selecciona pantalla biométrica, módulo AC + USB, respaldo o base
+  para acercar la cámara a ese componente.
+- Amplía el visor o restablece la perspectiva inicial.
+- Teclado: flechas para girar, + y - para zoom, espacio para giro,
+  Inicio para restablecer. Escape para cerrar la vista ampliada.
+- La rueda del ratón acerca/aleja cuando el visor tiene el foco.
+
+ARCHIVOS
+- index.html, styles.css: estructura y estilos adaptables.
+- app.js: galería fotográfica, simulador y contacto.
+- viewer3d.js: visor 3D independiente, sin librerías externas.
+- assets/chair-model.js: geometría 3D optimizada para WebGL.
+- assets/modelo-3d.webp: vista estática alternativa.
+- assets/: logo, diagrama y render conceptual visual.
+- modelo/ECOTECH_silla.blend: modelo editable en Blender 4.x.
+- modelo/crear_modelo.py: código de generación del modelo.
+
+CONTACTO
+Los botones de contacto abren el WhatsApp de ECOTECH (+52 986 118 7144)
+con un saludo prellenado. El formulario permite preparar una consulta
+personalizada para revisar y enviar desde WhatsApp. No envía mensajes
+automáticamente ni almacena datos. Los enlaces a Facebook e Instagram
+son los proporcionados por el equipo de ECOTECH. Las redes requieren internet.
+
+NOTA
+El producto y el modelo en 3D son conceptuales y se basan en la
+referencia proporcionada; no son CAD de fabricación ni prototipo
+validado. Las lecturas del simulador son ilustrativas.
+Las dimensiones originales se conservan en la ficha técnica.
